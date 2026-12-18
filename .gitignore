@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Local agent skill symlinks/copies (canonical source lives in SKILLS/)
+.claude/skills/
+.gemini/skills/
+.agents/skills/

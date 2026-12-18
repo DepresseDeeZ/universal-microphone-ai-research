@@ -1,0 +1,8 @@
+{
+  "name": "universal-microphone-ai-skills",
+  "displayName": "Universal Microphone AI Engineering Skills",
+  "version": "1.0.0",
+  "description": "12 specialized AI engineering skills for microphone hardware, DSP, neural speech enhancement, auto-calibration, real-time OS audio, and scientific audio QA.",
+  "license": "Apache-2.0",
+  "skills": "./SKILLS"
+}
